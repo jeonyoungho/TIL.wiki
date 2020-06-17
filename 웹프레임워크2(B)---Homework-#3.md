@@ -23,10 +23,12 @@
   * Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}  
 <img width="844" alt="스크린샷 2020-06-17 오후 6 40 25" src="https://user-images.githubusercontent.com/44339530/84882319-03b07600-b0ca-11ea-8511-49f42ad18ac1.png"><br>
 
-* Update (PUT): modify values of product with id=N: PUT http://localhost:9090/api/v1/products/{id}  
+* Update (PUT): modify values of product with id=N:<br>
+PUT http://localhost:9090/api/v1/products/{id}  
 <img width="844" alt="스크린샷 2020-06-17 오후 6 45 13" src="https://user-images.githubusercontent.com/44339530/84882758-af59c600-b0ca-11ea-8fa7-6957f9fb9a53.png">  
 
-* Delete (DELETE): delete product with id=N: DELETE http://localhost:9090/api/v1/products/{id}  
+* Delete (DELETE): delete product with id=N:<br>
+DELETE http://localhost:9090/api/v1/products/{id}  
 <img width="844" alt="스크린샷 2020-06-17 오후 6 46 44" src="https://user-images.githubusercontent.com/44339530/84882984-f9db4280-b0ca-11ea-84ce-a9ab523a9dd2.png">  
 
 
