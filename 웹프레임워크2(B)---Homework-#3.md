@@ -2,11 +2,12 @@
 
 
 <h3>1. Main URL: http://localhost:9090/api/v1/**</h3>
-1-1)application.properties에 sever 포트 설정<br>
-<img width="450" alt="스크린샷 2020-06-17 오후 5 58 21" src="https://user-images.githubusercontent.com/44339530/84877959-2344a000-b0c4-11ea-9645-c91a85fa6e0f.png">
 
-1-2)ProductController에 URL매핑  
-<img width="450" alt="스크린샷 2020-06-17 오후 5 57 54" src="https://user-images.githubusercontent.com/44339530/84877926-13c55700-b0c4-11ea-9429-87069bac3142.png">
+* application.properties에 sever 포트 설정<br>
+<img width="450" alt="스크린샷 2020-06-17 오후 5 58 21" src="https://user-images.githubusercontent.com/44339530/84877959-2344a000-b0c4-11ea-9645-c91a85fa6e0f.png"><br>
+
+* ProductController에 URL매핑<br>
+<img width="450" alt="스크린샷 2020-06-17 오후 5 57 54" src="https://user-images.githubusercontent.com/44339530/84877926-13c55700-b0c4-11ea-9429-87069bac3142.png"><br>
 
 <h3>2. API method</h3>
 
