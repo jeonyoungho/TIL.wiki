@@ -1,5 +1,3 @@
-# 웹프레임워크2(B) - Homework #3
-
 <img width="844" alt="스크린샷 2020-06-17 오후 5 41 41" src="https://user-images.githubusercontent.com/44339530/84876096-cf38bc00-b0c1-11ea-9b2f-56d184f013f8.png">
 
 
